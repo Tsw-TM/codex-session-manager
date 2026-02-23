@@ -1,0 +1,30 @@
+# Node/Vite outputs
+node_modules/
+dist/
+.vite/
+
+# Package managers
+.pnpm-store/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.local
+AGENTS.md
+
+# IDE/editor
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Sessions data (mounted/externally managed)
+sessions/
+/examples/
+
+# Tauri / Rust
+src-tauri/target/
+src-tauri/gen/
