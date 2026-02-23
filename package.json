@@ -1,0 +1,24 @@
+{
+  "name": "codex-sessions",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "tauri:frontend:dev": "vite --host 127.0.0.1 --port 5172",
+    "tauri:frontend:build": "vite build",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "@tauri-apps/api": "^2.0.0",
+    "vuetify": "^3.7.2",
+    "vue": "^3.5.12"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0",
+    "@vitejs/plugin-vue": "^5.1.4",
+    "vite": "^5.4.10",
+    "vite-plugin-vuetify": "^2.0.4"
+  }
+}
