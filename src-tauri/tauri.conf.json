@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Codex Sessions Manager",
+  "version": "0.1.0",
+  "identifier": "com.codex.sessions.manager",
+  "build": {
+    "beforeDevCommand": "npm run tauri:frontend:dev",
+    "devUrl": "http://localhost:5172",
+    "beforeBuildCommand": "npm run tauri:frontend:build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Codex Sessions Manager",
+        "width": 1460,
+        "height": 980,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": false
+  }
+}

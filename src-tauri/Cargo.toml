@@ -1,0 +1,15 @@
+[package]
+name = "codex-sessions-manager"
+version = "0.1.0"
+description = "Cross-platform desktop app for browsing and managing Codex sessions"
+edition = "2021"
+rust-version = "1.77"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+chrono = { version = "0.4", features = ["clock"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
